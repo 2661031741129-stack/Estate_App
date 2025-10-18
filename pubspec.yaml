@@ -1,0 +1,36 @@
+name: estate_app
+description: "A new Flutter project."
+publish_to: 'none' # แอพนี้ไม่เผยแพร่ไป pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.2 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # สำหรับ iOS style icons
+  cupertino_icons: ^1.0.8
+
+  # เพิ่ม Google Fonts
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # ถ้าต้องการเพิ่ม asset ของรูปจากเครื่องในอนาคต
+  # assets:
+  #   - images/
+
+  # ตัวอย่างถ้าอยากใช้ font แบบ local
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: fonts/CustomFont-Regular.ttf
